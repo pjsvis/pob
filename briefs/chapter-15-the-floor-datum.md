@@ -60,3 +60,17 @@ This practical test allows you to run a direct smoke test on the Approach and Re
 > **The Verification Metric:** If you discover that your foot can now glide into a deep, long point with a soft, clean elasticity, and the violent cramp reflex has completely vanished or shifted significantly further down the line—*without you ever stretching your arch or changing your nutrition*—then the change has taken hold. The autonomous governor has recognized the scam, aborted the protection, and opened up the master metric.
 
 ---
+
+## The Boundary: What the Floor Does Not Do
+
+The floor is not a cure for back pain. It would be selling you something to let you leave thinking otherwise.
+
+What a floor session changes is the load regime: the demand the body carries into the next day, the resting tone it holds against gravity, the configuration a day spent upright has left behind. That is a setpoint operation, and it is real. What it does not change is the pain itself, because the pain is not computed where the load is.
+
+The cramp scam already told you this much. The alarm was computed centrally, and the local tissue was its pretext. Chronic back pain is the same arrangement at a longer timescale. The diagnosis most people eventually receive is "nonspecific" — no lesion, no structure to point at, nothing on the scan that explains the signal. The signal is real. The tissue is not its reason. It is computed in the nervous system's own accounting of threat, memory, and expectation. The floor changes that account's inputs. It does not change the accountant.
+
+So the honest formulation is the narrow one. The floor is the highest-leverage intervention on structural symmetry — on the demand, the tone, the configuration. It is not the highest-leverage intervention on pain. Those were never the same problem, and the distinction is worth keeping straight.
+
+If you lie on the floor for fifteen minutes and your back still hurts, you have not failed the protocol. You have run it and found its edge. The ache that persists is telling you that the work it needs is not done lying down. That is not a disappointment. It is a map with a boundary drawn on it, which is more than most advice about the back ever gives you.
+
+---

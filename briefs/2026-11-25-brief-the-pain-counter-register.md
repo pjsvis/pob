@@ -1,13 +1,13 @@
 # Brief: The Pain Counter-Register
 
 **Date:** 2026-11-25
-**Status:** Open — needs assessment
+**Status:** Assessed 2026-11-25 — accepted in part; boundary section drafted into Ch15. See *Assessment* below for the two findings that reshaped the plan.
 **Source:** `assets/2026-11-25-nyt-back-pain.md` (Matthew Shaer, "Why So Many of Us Have Chronic Back Pain, and Why It Won't Go Away," *NYT Magazine*, 24 Nov 2026)
 **Related:** `assets/floor-lying-tensor-analysis.md`; `assets/2026-08-15-the-fear-of-the-flat.md`; `assets/2026-09-19-the-two-timescale-argument.md`; `assets/2026-09-19-prestress-restoration-digest.md`; `assets/traditional-practices-sleeping-postures.md`; `assets/second-sleep-and-prestress-hypothesis.md`; `briefs/chapter-15-the-floor-datum.md`; `briefs/2026-06-28-brief-the-pain-scale-chapter.md`; `td-fdcbc2` (floor-lying biomechanics)
 
 ## Track and sink
 
-**Primary: a boundary section in Ch15 (The Floor Datum).** The book currently claims that "doing nothing on the floor is officially the highest-leverage engineering decision a human being can make" (`briefs/chapter-05-the-idle-state.md:78`; repeated in `briefs/appendix-a-falsification-protocols.md:145`) and never states what the floor cannot do. The article supplies that statement, in a register the reader already trusts. A book that makes an absolute claim without naming its limit is a book that reads as a slogan, and the article is the cheapest available counter-weight.
+**Primary: a boundary section in Ch15 (The Floor Datum).** The book currently claims that "doing nothing on the floor is officially the highest-leverage engineering decision a human being can make" (`briefs/appendix-a-falsification-protocols.md:145`) and never states what the floor cannot do. **Corrected on assessment:** the claim is *not* in the live Ch05 — `briefs/chapter-05-the-idle-state.md` is 51 lines and does not contain it. It survives in the appendix and in the pre-voice-pass draft (`briefs/2026-06-26-05-the-idle-state.md:78`). The original citation in this brief pointed at the wrong file and a non-existent line. The article supplies that statement, in a register the reader already trusts. A book that makes an absolute claim without naming its limit is a book that reads as a slogan, and the article is the cheapest available counter-weight.
 
 **Secondary: hook material for the pain-scale chapter**, if that open brief (`briefs/2026-06-28-brief-the-pain-scale-chapter.md`) proceeds. The article's "90 percent nonspecific" is the strongest available evidence that the 1–10 scale is a volume slider on a signal with no referent — which is that chapter's thesis, stated in the *Times*.
 
@@ -40,7 +40,7 @@ That is a category error, and it has the same shape as the "comfortable" bait-an
 
 ## Constraints — where the article genuinely constrains us
 
-**1. The population evidence is a live falsifier.** 619M, up 60% since 1990, 843M by 2050; 80% of adults will have a spell (`:31,37`). If the floor were the answer, floor-sleeping cultures should show materially lower prevalence. The corpus's population leg rests on Tetley 2000 — and the asset itself flags that its "almost zero instances of chronic low back pain" is unverified and its operational prose should be discarded (`assets/second-sleep-and-prestress-hypothesis.md:813-816`). One unverified paper against a Lancet trend line is an **unpaid claim**. The brief's falsifier, and the section's obligation, is to say so before a reader does.
+**1. The population evidence is a live falsifier.** 619M, up 60% since 1990, 843M by 2050; 80% of adults will have a spell (`:31,37`; "no one is truly exempt" is at `:35`, not `:37`). If the floor were the answer, floor-sleeping cultures should show materially lower prevalence. The corpus's population leg rests on Tetley 2000 — and the asset itself flags that its "almost zero instances of chronic low back pain" is unverified and its operational prose should be discarded (`assets/second-sleep-and-prestress-hypothesis.md:813-816`). One unverified paper against a Lancet trend line is an **unpaid claim**. The brief's falsifier, and the section's obligation, is to say so before a reader does.
 
 **2. "90% nonspecific" constrains the mechanism, not just the intervention.** If nine in ten diagnoses have no structural referent (`:57`), the floor's mechanism — sustained-load remodelling — cannot be the whole story of chronic LBP. The defensible answer is the two-timescale one: the floor is not a treatment for the pain; it is a setpoint operation on the load regime the pain is computed from. That is a real answer, but it is *not* what the corpus currently says. Ch05 says "the ache gets quieter… it ceases to indicate that things are going wrong" (`briefs/chapter-05-the-idle-state.md:28`) — a claim about pain *interpretation*, which the article's evidence says is computed centrally and can be recomputed without any change in the tissue. That sentence is either a lovely convergence with PRT or a conflation of the two registers. **The section must pick one, and the article supplies the means to tell them apart.**
 
@@ -57,7 +57,7 @@ Grep confirms zero prior coverage of Sarno, PRT, central sensitisation, Apkarian
 ## Deliverables
 
 1. **A boundary section in `briefs/chapter-15-the-floor-datum.md`** — "What the floor does not do" — stating: (a) the floor is a setpoint operation on the load regime, not a treatment for centrally computed pain; (b) the 90% nonspecific figure and the pain-matrix evidence as the reason; (c) the population prevalence as the honest unresolved leg; (d) the placebo arm as the open question. Register: the staved-finger voice, not the article's.
-2. **A one-paragraph correction in Ch05's pain sentence** (`briefs/chapter-05-the-idle-state.md:28`), or a footnote, separating "the ache gets quieter" (tissue/load) from "it ceases to indicate things are going wrong" (interpretation) — the two registers the article distinguishes and the sentence currently merges. Coordinate with the voice pass; this is a perturbation, not a rewrite.
+2. **A one-paragraph correction in Ch05's pain sentence** (`briefs/chapter-05-the-idle-state.md:28`), or a footnote, separating "the ache gets quieter" (tissue/load) from "it ceases to indicate things are going wrong" (interpretation) — the two registers the article distinguishes and the sentence currently merges. Coordinate with the voice pass; this is a perturbation, not a rewrite. **Amended on assessment:** the build has no footnote mechanism — no footnote plugin in the markdown pipeline, and the only inline block is `:::explanation` — so "footnote" is not an available option. The sentence is also a report of what the practitioner feels, not a mechanism claim; it does not assert that the tissue changed. Left untouched; the boundary section carries the mechanism caveat instead. Revisit only if the chapter is read as promising relief.
 3. **A pointer in the pain-scale chapter brief** (`briefs/2026-06-28-brief-the-pain-scale-chapter.md`) naming the article's "90% nonspecific" as hook material if that chapter proceeds. No edit to that brief's placement decision; just the source note.
 4. **A lexicon candidate, held until the second occurrence** — the "gate vs conditions" distinction as a named heuristic (*the gate is the permission; the conditions are the cause*). Not coined in this brief; the brief only records that the article is the second occurrence of the distinction already stated in `traditional-practices-sleeping-postures.md:247`. By the incremental-formalisation rule, second occurrence is the trigger — but the CL is amended only in a dedicated pruning session. Flag, do not coin.
 
@@ -70,6 +70,41 @@ Grep confirms zero prior coverage of Sarno, PRT, central sensitisation, Apkarian
 - **Single-voice gate.** The section drafts from scratch against the staved-finger benchmark; the article is source, not text to rewrite. Shaer's register is a magazine register; ours is not.
 - **Sequence.** Ch15 edits are a perturbation; they follow the title pass (`td-cd7bb7`) and precede registry hygiene (`td-7fbb8c`), consistent with the curation playbook's chapter-add rule. This is a section, not a chapter — no renumbering.
 
+## Assessment — 2026-11-25
+
+### What was verified
+
+Every line reference in this brief was checked against the source. Two defects were found and are corrected above: the "no one is truly exempt" quotation sits at `:35`, not `:37`; and the "highest-leverage" claim is not in the live Ch05 at all — it is in Appendix A (`briefs/appendix-a-falsification-protocols.md:145`) and in the pre-voice-pass draft. The remaining references resolve: `:19,31,33,49,51,53,57,63,65,69,87,95,119,121,123`; `briefs/chapter-05-the-idle-state.md:28`; `assets/second-sleep-and-prestress-hypothesis.md:825-826`; `assets/traditional-practices-sleeping-postures.md:247`; `assets/floor-lying-tensor-analysis.md:22-26`.
+
+### Finding 1 — the claim is already scoped, and the brief over-read it
+
+The appendix's falsifier is scoped to *structural symmetry*: resting paraspinal noise, resting metabolic cost, expansion of the mapped coordinate space. It does not claim to fix pain. Read literally, the "highest-leverage engineering decision" sentence is about the load regime, and the article's evidence — central computation, the pain matrix, 90% nonspecific — addresses a different outcome. The two do not collide.
+
+The book's problem is therefore not that the claim is unscoped. It is that the reader will hear "highest-leverage" as a promise about the back, because the surrounding material is full of backs. The boundary's job is to make the scope *legible*, not to weaken the claim. That is a smaller and more defensible intervention than the brief first proposed, and it is what the drafted section does.
+
+### Finding 2 — the boundary section is native to Ch15, not bolted on
+
+Ch15 already argues that the cramp is a centrally computed false alarm whose local tissue is the pretext. The article's evidence is that chronic pain is the same arrangement at a longer timescale. So the section is not a counter-register import; it is the chapter's own logic applied to the case the chapter had not named. The drafted section opens by saying so ("The cramp scam already told you this much"), which is why it reads as an extension rather than a disclaimer.
+
+### Finding 3 — no bibliography home for the number
+
+Appendix B ("The Historical Lineage") is listed in the table of contents (`content/00-table-of-contents.md:65`) and does not exist as a file. The book's chapters carry no inline citations and no References sections. The drafted section therefore states "nonspecific" qualitatively and leaves the 90% figure to this brief. If the figure is used in the chapter, Appendix B needs the entry first — otherwise it is an unpaid claim in the manuscript.
+
+### Decisions taken
+
+| Open question | Decision | Reason |
+|---|---|---|
+| Ch15 or Ch05 for the boundary section | **Ch15**, closing section, `## The Boundary: What the Floor Does Not Do` | The boundary is a property of the datum; and Ch15 already carries the central-computation argument the section extends |
+| Ch05 sentence: footnote or rewrite | **Neither, for now** | No footnote mechanism exists; and the sentence reports an experience, not a mechanism. Revisit only if the chapter reads as promising relief |
+| "Gate vs conditions" as a CL entry | **Flagged, not coined** | Second occurrence confirmed; the CL is amended only in a dedicated pruning session |
+| Appendix A's absolute claim | **Untouched** | The claim is already scoped to structural symmetry; the section makes the scope legible without blunting the falsifier |
+
+### What remains open
+
+- **The placebo arm.** The section poses the question and does not answer it. That is deliberate: the experiment has not been run.
+- **The population leg.** The section does not touch it. The corpus's epidemiological claim still rests on Tetley 2000, and the article's trend line is the counter. That is a live falsifier and it belongs in Appendix A, not in a closing section — flagged for the next pass, not fixed here.
+- **Appendix B.** The number needs a home before the chapter can use it.
+
 ## Open questions for assessment
 
 1. **Is the boundary section Ch15's, or does it belong in Ch05 (the idle state)?** Ch15 is "the floor datum" and already carries the "nothing happens" instruction; the boundary reads as its honest close. Ch05 is where the "highest-leverage engineering decision" claim lives. My read: Ch15, because the boundary is a property of the datum, not of the idle state — but the claim being bounded is Ch05's, so the section may need to point back.
@@ -79,5 +114,5 @@ Grep confirms zero prior coverage of Sarno, PRT, central sensitisation, Apkarian
 ## Notes
 
 - The article's "the average adult spine" paragraph (`:19`) is the single best piece of evidence in the piece for the floor thesis, and the article does not know it. If the section needs one sentence to make the reader feel the frame defaulting, that is the sentence.
-- The article's "no one is truly exempt" (`:37`) and "the burden falls most heavily on socioeconomically disadvantaged" (`:33`) are the structural argument for the free intervention. The floor is the only treatment in the article's own list that costs nothing, and it is the only one absent from the list. That absence is the "default shape" in institutional form, and it is worth naming explicitly rather than leaving the reader to notice.
+- The article's "no one is truly exempt" (`:35`) and "the burden falls most heavily on socioeconomically disadvantaged" (`:33`) are the structural argument for the free intervention. The floor is the only treatment in the article's own list that costs nothing, and it is the only one absent from the list. That absence is the "default shape" in institutional form, and it is worth naming explicitly rather than leaving the reader to notice.
 - Do not confuse this brief with the pain-scale chapter brief. That one is about the *instrument* (the 1–10 scale); this one is about the *limit* (what the floor cannot fix). They share a source and not a thesis.
