@@ -40,7 +40,7 @@ That is a category error, and it has the same shape as the "comfortable" bait-an
 
 ## Constraints — where the article genuinely constrains us
 
-**1. The population evidence is a live falsifier.** 619M, up 60% since 1990, 843M by 2050; 80% of adults will have a spell (`:31,37`; "no one is truly exempt" is at `:35`, not `:37`). If the floor were the answer, floor-sleeping cultures should show materially lower prevalence. The corpus's population leg rests on Tetley 2000 — and the asset itself flags that its "almost zero instances of chronic low back pain" is unverified and its operational prose should be discarded (`assets/second-sleep-and-prestress-hypothesis.md:813-816`). One unverified paper against a Lancet trend line is an **unpaid claim**. The brief's falsifier, and the section's obligation, is to say so before a reader does.
+**1. The population evidence is a live falsifier.** 619M, up 60% since 1990, 843M by 2050; 80% of adults will have a spell (`:31,37`; "no one is truly exempt" is at `:35`, not `:37`). If the floor were the answer, floor-sleeping cultures should show materially lower prevalence. The corpus's population leg rests on Tetley 2000 — and the asset itself flags that its "almost zero instances of chronic low back pain" is unverified and its operational prose should be discarded (`assets/second-sleep-and-prestress-hypothesis.md:813-816`). One unverified paper is an **unpaid claim**. The brief's falsifier, and the section's obligation, is to say so before a reader does. **Corrected 2026-11-28: the trend line is not a falsifier, and this item over-read it.** An unattributable trend is equally consistent with the thesis — 1990–2026 is also the period of maximum chair-time and minimum floor-time in the record — so it cannot count as evidence either way until someone attributes it. The falsifier is narrower and is the *comparison*: a floor-sleeping population with equal prevalence. That comparison still rests on Tetley 2000, unverified. The threat is not the trend; it is the unverified paper under our own leg. See Finding 4.
 
 **2. "90% nonspecific" constrains the mechanism, not just the intervention.** If nine in ten diagnoses have no structural referent (`:57`), the floor's mechanism — sustained-load remodelling — cannot be the whole story of chronic LBP. The defensible answer is the two-timescale one: the floor is not a treatment for the pain; it is a setpoint operation on the load regime the pain is computed from. That is a real answer, but it is *not* what the corpus currently says. Ch05 says "the ache gets quieter… it ceases to indicate that things are going wrong" (`briefs/chapter-05-the-idle-state.md:28`) — a claim about pain *interpretation*, which the article's evidence says is computed centrally and can be recomputed without any change in the tissue. That sentence is either a lovely convergence with PRT or a conflation of the two registers. **The section must pick one, and the article supplies the means to tell them apart.**
 
@@ -90,6 +90,12 @@ Ch15 already argues that the cramp is a centrally computed false alarm whose loc
 
 Appendix B ("The Historical Lineage") is listed in the table of contents (`content/00-table-of-contents.md:65`) and does not exist as a file. The book's chapters carry no inline citations and no References sections. The drafted section therefore states "nonspecific" qualitatively and leaves the 90% figure to this brief. If the figure is used in the chapter, Appendix B needs the entry first — otherwise it is an unpaid claim in the manuscript.
 
+### Finding 4 — the trend line is not a falsifier, and the brief over-read it (2026-11-28)
+
+The population evidence (`:31`) was read above as a live falsifier against the book's epidemiological leg. It is not, and the mistake matters because it leans the argument the wrong way: a trend needs an attribution before it can contradict anything. Over 1990–2026 the thesis predicts *more* prestress loss and therefore more back pain, because that interval is the maximum chair-time, minimum floor-time period on record. The same numbers serve both accounts, so they decide neither.
+
+What the numbers do establish is the size of the stake — 619M, 843M by 2050 (`:31`) — which is the reason to run the comparison rather than a result of it. The falsifier is the comparison: a floor-sleeping population with materially equal prevalence. That rests on Tetley 2000, which the corpus's own asset flags as unverified (`assets/second-sleep-and-prestress-hypothesis.md:813-816`). The unresolved leg is therefore the paper, not the trend, and the section should say the smaller true thing rather than borrowing the larger false one.
+
 ### Decisions taken
 
 | Open question | Decision | Reason |
@@ -102,7 +108,7 @@ Appendix B ("The Historical Lineage") is listed in the table of contents (`conte
 ### What remains open
 
 - **The placebo arm.** The section poses the question and does not answer it. That is deliberate: the experiment has not been run.
-- **The population leg.** The section does not touch it. The corpus's epidemiological claim still rests on Tetley 2000, and the article's trend line is the counter. That is a live falsifier and it belongs in Appendix A, not in a closing section — flagged for the next pass, not fixed here.
+- **The population leg.** The section does not touch it. The corpus's epidemiological claim still rests on Tetley 2000, which remains unverified. **Amended 2026-11-28:** the article's trend line is not the counter-argument it was taken for (Finding 4); the open item is the unverified paper alone, and it belongs in Appendix A, not in a closing section — flagged for the next pass, not fixed here.
 - **Appendix B.** The number needs a home before the chapter can use it.
 
 ## Open questions for assessment

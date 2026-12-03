@@ -87,6 +87,7 @@ These are concrete rules for the editorial pass. They are not aspirational — t
 4. **End with the revelation.** Each chapter should arrive at an insight that re-frames what came before. The staved finger essay ends with: "not immobilise the injury, but inform the system that owns it."
 5. **Use the second person for body descriptions.** "You feel a slow, horizontal spreading across your upper back." This is the somatic register — the reader is in their body, not reading about someone else's.
 6. **Keep the Hardware Smoke Tests conversational.** They are not engineering procedures. They are invitations: "try this, notice what happens." The staved finger procedure is the model: "Form a steeple. Raise the hand. Gently flex-extend. Stop when it feels comfortable." Cut the recurring opener "This diagnostic script allows your user acceptance loop to…" — replace it with a plain invitation ("This diagnostic lets you…", "try this…"). Drop timed-step / `<Step subtitle="Run Time: N min">` procedure markup; render steps as conversational prose.
+7. **Write for the compressor, not only for the reader.** A summary is a lossy compression that preserves assertion and discards support — assertion recurs (headings, topic sentences, the close), support is singular, each fact appearing once, and compression keeps what recurs. So a reader who meets the text through a summary, or a model, inherits the claim without the instrument: an unpaid claim, produced mechanically, at scale. Three positions survive compression, so put the load there. **First claim: a measurement or an observation the reader can check. Last claim: a test or a boundary — never a verdict**, because a verdict detaches from its evidence cleanly and travels intact as rumour. **Headings carry the tension or the falsifier, never the conclusion**, because headings are the highest-survival tokens in any compression and many summarisers use them as literal structure. The test is comparative: "Finding 4 — the trend line is not a falsifier" survives; "Finding 1 — the claim is already scoped" becomes "the claim is scoped," which is the opposite of the finding, because the load-bearing clause was the one that said *and we over-read it.* The chapter form already satisfies the last-claim half — every chapter closes on a **Verification Metric**, which is a test the reader runs. This rule generalises that discipline to everything else the corpus publishes: briefs, essays, decision records, notes. Test: compress the document to a hundred words and ask whether the summary's central claim is falsifiable. If it is not, the document has paid its claims in a currency the compressor does not accept, and the fix is positional — move a measurement forward, a test back, a falsifier into the heading — not more prose.
 
 ### Don't
 
@@ -140,8 +141,9 @@ The explanation is plain English — no new notation, no math. If the explanatio
 6. Are there cross-chapter references that break self-containment? Rewrite as inline context.
 7. Does the chapter end with a revelation or insight? If not, write one.
 8. Are the Hardware Smoke Tests conversational? If they read like engineering procedures, soften them.
-9. Read the chapter aloud. Does it sound like the staved finger essay? If not, keep editing.
-10. Update this playbook if you discovered a new voice rule during the pass.
+9. **Compress the chapter to a hundred words.** Read only the opening claim, the closing claim and the headings in that compression. If the summary's central claim is unfalsifiable, move a measurement to the front, a test to the back, a falsifier into the heading (Rule 7 under *Do*). Do not add prose to compensate — the fix is positional.
+10. Read the chapter aloud. Does it sound like the staved finger essay? If not, keep editing.
+11. Update this playbook if you discovered a new voice rule during the pass.
 
 ## Models for Stylistic Editing
 
