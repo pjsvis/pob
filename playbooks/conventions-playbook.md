@@ -34,6 +34,8 @@ change. What once made sense becomes noise, then harm.
 | `dist/` = generated output | Always clean, never committed | 2026-06-24 |
 | `scripts/` = support scripts | Tooling, automation, not shipped | 2026-06-24 |
 | `decisions/` = canonical ADR directory | Single numbering scheme (001–007); `docs/adr/` was a palimpsest, consolidated | 2026-06-28 |
+| **Citations** | | |
+| Document references carry their silo-root path | Every reference to a silo document names it from the root: `assets/2026-12-03-n1-bars-mirror.md`, not `2026-12-03-n1-bars-mirror.md`. A bare filename is a reference that needs an index lookup to resolve; a full path resolves in one step — for a reader, an editor and a `read` tool alike. **The property served:** a reference that can be dereferenced without a search, which is what makes the citation graph checkable in one pass. The graph is the oracle (`decisions/` ADR-057), and an oracle you must grep for is not yet an oracle | 2026-12-03 |
 | **Principles** | | |
 | Tidy-first | Fix what's cheap now; brief what's expensive; never let a barnacle sit unexamined | 2026-06-28 |
 | Single-voice gate | Every track passes through one voice pass before publication | 2026-06-28 |

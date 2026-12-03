@@ -1,6 +1,6 @@
 # n=1 field report: standing pandiculation on the bars, and the outer column taking the load
 
-*Recorded 2026-12-03. A protocol and its readouts, from the operator. Relevant to `td-fdcbc2` (floor-lying biomechanics), `2026-09-23-pandiculation-as-hysteretic-search.md`, `2026-09-19-the-two-timescale-argument.md`, `briefs/chapter-12-the-plantar-interface.md`, `briefs/chapter-14-the-asymmetric-constraint.md`. An n=1 — one observer's trajectory, not a claim.*
+*Recorded 2026-12-03. A protocol and its readouts, from the operator. Relevant to `td-fdcbc2` (floor-lying biomechanics), `assets/2026-09-23-pandiculation-as-hysteretic-search.md`, `assets/2026-09-19-the-two-timescale-argument.md`, `briefs/chapter-12-the-plantar-interface.md`, `briefs/chapter-14-the-asymmetric-constraint.md`. An n=1 — one observer's trajectory, not a claim.*
 
 ## The two histories are not the same length
 
@@ -11,7 +11,7 @@ Corrected on record, since the distinction matters for what any of this means:
 | Somatic amnesia in the **left calf** (outer, specifically) | **~26 years** |
 | The **stuck left Kua** | **~7 years** |
 
-The asymmetry is load-bearing. A 26-year afferent omission is a map that has been wrong for longer than many readers have been alive; a 7-year guarding pattern is a recent defensive history. The fast matrix layer turns over in under a day (`2026-09-19-the-two-timescale-argument.md`); neither number is a tissue claim. They are both claims about how long a *representation* has been held.
+The asymmetry is load-bearing. A 26-year afferent omission is a map that has been wrong for longer than many readers have been alive; a 7-year guarding pattern is a recent defensive history. The fast matrix layer turns over in under a day (`assets/2026-09-19-the-two-timescale-argument.md`); neither number is a tissue claim. They are both claims about how long a *representation* has been held.
 
 ## The protocol, as practised
 
@@ -100,7 +100,7 @@ Minor cramps in a newly recruited region are predicted, self-limiting, and evide
 
 ### Item 10 is worth more than a reduction in pain would have been
 
-"Still aches, but it can be pandiculated" is a different kind of statement from "aches less." The first is a change in the *affordance* — the frontier at that range has gone from a wall to a gradient, which means it now carries path information. That is the precondition for the search: `2026-09-23-pandiculation-as-hysteretic-search.md` requires telemetry while actuating, and an ache you can work is exactly telemetry; an ache that stops you is exactly the absence of it. A 20% amplitude reduction with the same category would be the weaker finding.
+"Still aches, but it can be pandiculated" is a different kind of statement from "aches less." The first is a change in the *affordance* — the frontier at that range has gone from a wall to a gradient, which means it now carries path information. That is the precondition for the search: `assets/2026-09-23-pandiculation-as-hysteretic-search.md` requires telemetry while actuating, and an ache you can work is exactly telemetry; an ache that stops you is exactly the absence of it. A 20% amplitude reduction with the same category would be the weaker finding.
 
 ### Item 9 — provisional verdict on the medial-arch question
 
@@ -123,7 +123,7 @@ The term is new to the corpus, and it is worth defining because it is a distinct
 Three distinctions, in order of usefulness:
 
 1. **A condition is not a claim.** "The bars caused the improvement" is a claim and may be false. "The bars are where the search happens" is a condition and is simply true. There is nothing fallacious about using equipment; the fallacy lives entirely in the attribution. So resisting it does not mean abandoning the bars — it means keeping them in the conditions column and letting the subtraction decide which column they belong in.
-2. **Scaffold or toolkit** — the distinction the corpus already owns (`2026-09-23-n1-floor-futon-biphasic.md`: "not a ladder but a toolkit"). A **scaffold** is withdrawn once the structure stands; a **toolkit** is kept because the job recurs. Which one the bars are is an empirical question, and the Canada window answers it: if the state holds without them, they were a scaffold; if it degrades, they are a toolkit and there is no shame in that — the futon argument makes the same case for a working surface. The Fallacy would be claiming a toolkit *built* the house.
+2. **Scaffold or toolkit** — the distinction the corpus already owns (`assets/2026-09-23-n1-floor-futon-biphasic.md`: "not a ladder but a toolkit"). A **scaffold** is withdrawn once the structure stands; a **toolkit** is kept because the job recurs. Which one the bars are is an empirical question, and the Canada window answers it: if the state holds without them, they were a scaffold; if it degrades, they are a toolkit and there is no shame in that — the futon argument makes the same case for a working surface. The Fallacy would be claiming a toolkit *built* the house.
 3. **The base rate worry is smaller here than it looks, and in the opposite direction.** Regression to the mean bites when a measurement was selected because it was extreme. The left calf was not selected at its worst; it had been the same for 26 years, and the Kua for 7. A stable chronic deficit measured at an arbitrary time has very little room to regress toward, so the flattering statistical explanation is weak. What is *not* weak is the apparatus-conditioning explanation — and that is exactly what the subtraction tests. So the worry to hold is the one the operator is holding, and the reason to hold it is arithmetic, not modesty.
 
 ## Open items
@@ -148,7 +148,7 @@ That is the stronger design, and for a specific reason: the thesis under test is
 
 ### Reconciling two futon observations
 
-`2026-09-23-n1-floor-futon-biphasic.md` recorded the futon as *more* useful for pandiculation once the high-amplitude peaks were gone — "rolling foothills," dense sampling over a broader contact patch. Today's note records the futon as *slowing* the reset. These do not conflict once the two processes are separated:
+`assets/2026-09-23-n1-floor-futon-biphasic.md` recorded the futon as *more* useful for pandiculation once the high-amplitude peaks were gone — "rolling foothills," dense sampling over a broader contact patch. Today's note records the futon as *slowing* the reset. These do not conflict once the two processes are separated:
 
 | Process | What it needs | Instrument |
 |---|---|---|
@@ -345,3 +345,26 @@ So the property is not intellect, it is **role**. Not *don't show a fool*, but *
 **The revised rule:**
 
 > Show incomplete work to anyone who will engage it. Show finished work to anyone who will assess it. Know which one is in front of you.
+
+## 2026-12-03, closing note — grep first
+
+The whole of the fifth note was already written, in two lines, in files nobody opened:
+
+```
+content/floor-state.md:7
+content/upright-state.md:7
+```
+
+One `rg "half space"` would have produced them. A fortnight of derivation produced the same content by the long road. Recorded as a process note rather than a confession, because the residue is worth more than the embarrassment.
+
+**The value of a derivation is only legible against the existing record.** Derive blind and you cannot tell whether you have *confirmed* the definition or *contradicted* it — and only the second is interesting. This one confirmed, so the fortnight bought a convergence check: worth more than the file alone, much less than it cost, and the price was paid for a result whose category could not be determined until after it was paid.
+
+**The asymmetry is the lesson.** A confirmation is the cheap result; a contradiction is the expensive and interesting one, and it is available only to somebody who read first. So the order is: read, then derive, then compare. Deriving first is not a virtue and not a vice — it is a wager whose odds you cannot see until the reading is done.
+
+### Why the date is the handle
+
+The operator's remark, and it is worth keeping: *12-03 will be a mnemonic.*
+
+That is not sentiment, it is the retrieval mechanism. **A date is the only index a human memory never loses.** One remembers *when* long after forgetting *what*, which makes a date-prefixed filename the one key into the silo that the person who wrote it cannot mislay. The corpus's naming convention — `YYYY-MM-DD-slug.md` — is usually justified as tidiness. It is better justified as the human-compatible index: the slug encodes what the file is about, and the date encodes how to remember that it exists.
+
+Which is the practical face of *continuity is re-reading, not recall* (`AGENTS.md`, clause 3). The record does not need to be remembered. It needs to be **findable from the one thing that will be remembered**, and that is the date.

@@ -69,6 +69,12 @@ Fix what's cheap now; brief what's expensive; never let a barnacle sit unexamine
 
 The yap is research; the voice is authorship; never let the yap author. See `blog/the-yap-and-the-voice.md` for the full argument.
 
+### Citations resolve from the silo root
+
+Every reference to a silo document names it from the repository root — `assets/2026-12-03-n1-bars-mirror-standing-pandiculation.md`, not `2026-12-03-n1-bars-mirror-standing-pandiculation.md`. The reason is dereferenceability, not tidiness: a bare filename is a reference that needs a search to resolve, and a reference you must grep for is not yet a reference. A full path resolves in one step for a reader, an editor and a `read` tool alike, which is what makes the citation graph checkable in a single pass — and the graph is the oracle. A reference to a line that does not exist is worse than a bare one, because it looks like an audit surface and is not.
+
+The convention's row is in `playbooks/conventions-playbook.md:38`; the sweep and the checker are planned in `briefs/2026-12-03-brief-citation-paths.md`. *A mention is not a citation* — a filename discussed as a class of file needs no path, and forcing one makes the prose worse.
+
 ### The applecart principle
 
 A book is a context the reader enters somatically — they feel the room before they read the argument. Every register shift, jarring metaphor, rendering glitch, or broken promise is a contract violation that upsets the applecart: the reader's body leaves the room, and the mind follows with a post-hoc reason. The voice gate and tidy-first are trust-preservation mechanisms for the context, not stylistic preferences. The build passing is not enough; a human (or a proof-reader agent — see `playbooks/proof-reader-agent.md`) reading the rendered output is the only test that catches what the reader feels.
