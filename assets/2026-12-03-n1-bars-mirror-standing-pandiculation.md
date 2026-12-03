@@ -63,8 +63,10 @@ Either way, record it daily and briefly. A three-week absence with no notes is t
 
 ## Instruments available, none of which cost anything
 
-- **Two bathroom scales, one under each foot**, standing at rest. A crude bilateral load cell. If the distribution is evening out, it shows in numbers over weeks. This is the measurement that would convert the operator's inference into a readout.
-- **Doorframe height at a fixed hour** (the diurnal creep metric from `assets/2026-11-25-nyt-back-pain.md:19`). Whether the column's sustained-load response is changing.
+- **Medial arch deformation** under single-foot load, as above.
+- **Doorframe height at a fixed hour** — *held in reserve, not recommended*: a score, and the founding rule of the practice is no scores. See the note on score versus trace above.
+
+**Struck 2026-12-03: no weighing scale was ever proposed by the operator, and none is available.** The bilateral-load suggestion was the session's invention and it is withdrawn on two grounds — an instrument that does not exist, and a score that the practice's founding rule forbids. What replaces it is subtraction, which needs no equipment: remove one condition, notice qualitatively, restore it. The ordering is **observation → subtraction → measurement**, and it stops at the first that resolves the question.
 - **The clunk symmetry test:** approach from flexion only, then extension only, then both. Note which produces the clunk and which clears it. Cheap, and it is the diagnostic rather than the symptom.
 - **Medial arch deformation** under single-foot load, as above.
 
@@ -129,7 +131,217 @@ Three distinctions, in order of usefulness:
 1. **The medial-arch load test** — now partly answered by item 9; the deformation test is still the cash-out and is still not run.
 2. **The clunk symmetry test** — flexion only, extension only, both. It moves the clunk from symptom to instrument.
 3. **Foot cramps: log frequency, amplitude, and whether they occur at rest.** Escalation at rest is the only version that warrants backing off.
-4. **Two scales under two feet**, daily, from now to departure — a two-week baseline for the Canada comparison.
+4. **Subtraction, in the order that needs no instruments:** mirror removed for a week; then bars reduced to fingertip contact; then standing replaced by floor. Notice, do not score.
 5. **Log the Canada period daily.** Three weeks, three variables removed. No notes is the worst available outcome and the likeliest.
 6. **Watch the left hip range, not the gait.** Gait symmetry is compatible with an unchanged envelope; the range is the quantity that carries the claim.
 7. **Does the left-glute ache settle under the same load or escalate?** Two weeks answers it; the same question now applies to the foot.
+
+## 2026-12-03, third note — the futon verdict, and the datum's three requirements
+
+### The reversal test had already been run, and it was designed better than the one proposed
+
+Open item 4 asked for an on/off/on reversal. It turns out it was already performed — not as a **withdrawal of practice** but as a **substitution of the datum**: floor, then futon, then floor, with the practice held constant throughout.
+
+That is the stronger design, and for a specific reason: the thesis under test is not that *practice* works, but that a **rigid datum** does the work. Holding the practice constant and varying only the surface's compliance isolates exactly the variable the argument names. A bare withdrawal would have confounded "the datum matters" with "doing anything matters."
+
+**Verdict, as reported:** the futon "seemed to slow or stop things happening." The floor is the key. The futon is retained as an occasional instrument, in the operator's image, "like having a warm bath."
+
+### Reconciling two futon observations
+
+`2026-09-23-n1-floor-futon-biphasic.md` recorded the futon as *more* useful for pandiculation once the high-amplitude peaks were gone — "rolling foothills," dense sampling over a broader contact patch. Today's note records the futon as *slowing* the reset. These do not conflict once the two processes are separated:
+
+| Process | What it needs | Instrument |
+|---|---|---|
+| **Pandiculation** — the search | telemetry while actuating, sampled from a diffuse low-amplitude field | distributed contact: the futon |
+| **Prestress restoration** — the set-point operation | a fixed reference, and no residual shear to manage | rigid contact: the floor |
+
+The 23 September asset already carried the general form of this — *instrument choice follows the field being treated*. Today supplies the second process, and with it the reason a compliant surface is a poor datum: not that it is uncomfortable, but that **it removes the reference against which the error is measured.** A surface that deforms to accommodate the body cannot tell the body where it is.
+
+### The datum's three requirements
+
+The operator's formulation, which is the sharpest thing in this record and the reason the note exists:
+
+> The pre-cognitive movement systems are definitely into warmth, but the requirement is for a firm surface and the orthogonal gravity vector.
+
+Three conditions. The third is the one the surrounding literature almost always omits, and it is the load-bearing one:
+
+1. **Warmth.** The fast matrix — hyaluronan, water, the gliding interfaces — is temperature-sensitive. A wrapped session and a cold-floor session are not the same experiment. This condition is *environmental*.
+2. **Firmness.** Practically infinite stiffness in the normal direction, so the surface does not deform to accommodate the body's configuration. The body must come to the surface's configuration, not the reverse. This condition is *material*.
+3. **The orthogonal gravity vector.** The surface normal must be parallel to $\mathbf{g}$.
+
+Why (3) does the work. On a rigid **horizontal** plane, gravity is normal to the contact and the reaction is normal to it; there is no residual shear for the postural loops to manage, and no tangential component for friction or muscle to resist. On a **compliant** surface the body sinks into a depression, the local contact normals fan out across the contact patch, a shear distribution appears, and the system must hold a configuration to survive it. On an **inclined** surface gravity acquires a tangential component that must be resisted by something. In either case, *"doing nothing" is not mechanically available* — the system is still holding a shape.
+
+So (3) is not a convenience. It is the condition under which **the ablation is complete**. Without it, the practice is a rest with a residual load, and the residual load is exactly the thing the hypothesis claims is the problem.
+
+Which sharpens the whole framing, and is worth the record: the operative object is not "the floor." It is a **rigid, horizontal, warm datum** — and each adjective removes a class of residual work. The word *floor* conceals a conjunction, which is why "the floor" as a phrase has been doing less work than it appears to, and why a cold unyielding surface in the wrong orientation would not be the same experiment at all.
+
+### What this settles, and what it supersedes
+
+- The score-versus-trace question is settled: no scales, no daily numbers. Subtraction only, by noticing.
+- Open item 4 is partly closed — the futon substitution stands in for the mirror/bars subtractions as the *first* one, and it was decisive.
+- The futon question is closed as **toolkit, not scaffold**: retained, occasional, and justified by a specific process (the search) rather than by comfort.
+
+## 2026-12-03, fourth note — the floor as a trigger word
+
+An adoption observation rather than a biomechanical one, recorded because it constrains what the practice can be *told* to anyone.
+
+### The observation
+
+The floor is a triggering object for many of the operator's contemporaries. For them the floor is a fall, a heart attack, a bad outcome. It is also, separately, dirty — the province of vermin. The operator's current response is to characterise the practice in terms of **yoga**, **shiatsu**, and similar licensed floor-adjacent activities, on the grounds that *floor* is a trigger word.
+
+### The prior is correct, and that is the whole difficulty
+
+Falls are among the leading causes of serious injury and death past the seventh decade, and "found on the floor" is the opening line of an obituary far more often than the opening line of a health regime. The contemporaries are not being superstitious. They are pattern-matching correctly against a real base rate.
+
+So this is not an argument to be won and not a superstition to be corrected. **You cannot argue anyone out of a correct prior; you can only distinguish the case.** That reframes the task: the question is not how to get past a trigger word, but what the fear is a fear *of*.
+
+> **Evidence status.** The falls base rate is well established in the falls-prevention literature and is stated qualitatively here. No source is cited, so this paragraph is an unpaid claim for the purposes of anything that reaches a chapter — Appendix B would need the entry first. In this asset it stands as a widely-held clinical commonplace, which is not the same as a citation.
+
+### The fear's referent is helplessness, not the surface
+
+What is feared is not floor contact. It is **being on the floor and unable to get up** — helplessness, discovered. That is why the objection attaches to the surface rather than to the posture: nobody objects to a yoga mat, because a mat is inside a licensed scene with a teacher, a stated duration and an exit. The floor at home, alone, has none of those three. The missing properties are *social*, not mechanical.
+
+Which means relabelling the practice does not address the fear — it evades it, and evasion confirms the association it was meant to bypass. Every use of "yoga" as a designation votes for the proposition that "floor" was unacceptable.
+
+### The recommended designation: the prepared surface
+
+**The term is the operator's**, proposed 2026-12-03 as a better designation than either the euphemism or the bare noun, and adopted here on the following grounds.
+
+A euphemism **substitutes** a referent; a specification **names the same referent more fully**. *Yoga* is the first — it points at a different practice and imports that practice's frame. *The prepared surface* is the second: it is still a floor, with its conditions met and its purpose declared. That is the whole difference, and it is why one costs the practice its only advantage and the other does not.
+
+One word, three objections answered:
+
+- **Disgust.** *Prepared* implies someone prepared it. It is a demonstration rather than a claim, and it is carried by kit the operator already owns.
+- **The fall.** This is where the term earns itself. The thing feared is the *incidental* floor — the place you ended up. A prepared surface is the opposite of an incidental one; **intentionality is the entire content of the difference.** The answer to "the floor is dangerous" is not "no it is not," it is "this is not that."
+- **The social question.** "What are you doing?" now has an answer that is an **activity** rather than a **therapy** — no licence, no lineage, no lineage-fee.
+
+It also repairs the defect noted earlier in this record. The operative object was never "the floor": it is an assembly — floor, thin mat, blanket — and the word *floor* concealed a conjunction. *Prepared surface* names the assembly, and it is a **specification of properties rather than a piece of furniture**, which is the right level of abstraction for something that has to travel to other people's houses. A mat on a floor qualifies. A table does not. A mattress does not, because it fails firmness and normality.
+
+**One formulation the term makes available, and it is the best sentence to come out of this thread:** *the doing is in the preparation; the practice is the abstention.* That resolves "lie on the floor and do nothing reads as depression" without a lie, and it is the only version of the instruction that survives being said aloud to a contemporary.
+
+#### Two cautions on scope, both about the term and neither about its substance
+
+1. **Specify the setting, never the result.** *Prepared surface* covers the three conditions — warm, firm, and the surface normal parallel to $\mathbf{g}$. It must not become a checklist with a pass mark, or it reinstates the score that the practice forbids. The line already in this record holds: **the datum has three requirements; the practice has none.**
+2. **Keep it layered with "the floor datum", not rival to it.** Ch15 is *The Floor Datum*, and *datum* is the mathematical role — the fixed reference against which error is measured. *Prepared surface* is the physical assembly and the thing that gets said out loud. If the new term starts doing the mathematical work, Ch15's title becomes a barnacle; if the old one starts doing the interface work, the new term is decoration. Two terms, two referents, stated so that neither can drift into the other's slot.
+
+#### Lexicon placement — flagged, not coined
+
+By the general/local test in `AGENTS.md` (*could another silo use this term?*), this one is **general**: painters prepare surfaces, kitchens have mise en place. It therefore belongs in the general lexicon rather than the project's `conceptual-lexicon.jsonl`. Recorded here as a flag for a pruning session; the CL is not amended as a side task.
+
+### Fallback: comparative licence, never identity claim
+
+If a comparative is needed anyway — and in some rooms it will be — the operative distinction is clause 4 in social dress, *a designation must not lie about its referent*:
+
+- **"It is a bit like yoga"** is true, and performs the social work of the euphemism without the false claim.
+- **"I do yoga"** is false, and buys an imported frame — the flexibility cult, the studio fee, the spiritual packaging — none of which are this practice's boundary conditions.
+
+Borrowing a vocabulary to pass a gate inherits the vocabulary's entailments. That is frame defaulting with the operator as its agent.
+
+*Shiatsu* is the weaker of the two comparatives on referent grounds: its referent is a practitioner, a table and a client. This practice's referent is one person, alone, on a floor. The gap is visible.
+
+### The kit economy, which is the strongest available move
+
+The disgust objection — dirt, vermin, "not my floor" — is a *separate* fear from the fall, and it is answered by kit rather than by words. The operator already carries the kit: **the blanket**. The same object that keeps the fast matrix warm also *is* the report that this surface has been prepared — not a metaphor for it. One artefact, two objections, and it is a demonstration rather than a claim, which is the only kind of argument that survives a correct prior.
+
+### The cost of the euphemism, which is now only a cost of the fallback
+
+The floor's single genuine advantage over every alternative is that it is **free, universal, unglamorous, and requires no teacher, no class and no equipment.** That is exactly the property that makes it available to the contemporaries being discussed — and it is the first property the word *yoga* removes. A designation chosen to reduce threat has removed the availability it was meant to convey. **The prepared surface keeps that advantage and answers the threat; the euphemism spends one to buy the other.** That asymmetry is the argument for the term.
+
+### Why this belongs in the record: it is the book's problem at book scale
+
+The book's central instruction is "lie on the floor and do nothing." That reads as either the most obvious instruction in the world or a symptom of depression, and the difference is entirely a matter of framing — not of evidence, of which there is more here than for most of what gets called a health practice.
+
+So the adoption barrier is not a marketing afterthought appended to a mechanical argument. It is a **property of the artefact's interface**, in the same class as the audit surface: the practice's credibility is read before its content is heard, and a surface that signals *fall* is read before a surface that signals *rest* regardless of what either one contains. That is a design problem about a designation, and this corpus has a rule for it.
+
+### Status
+
+**Proposal adopted as the recommendation, 2026-12-03.** *The prepared surface* is recommended; the comparative licence (*"a bit like yoga"*) is the fallback; the identity claim (*"I do yoga"*) is declined. What to say at a drinks party is still not settled by a document, and the operator's judgement in the room outranks this note. Recorded so that the reasoning is available the next time the question comes up, rather than being re-derived under social pressure — which is when reasoning is usually lost.
+
+## 2026-12-03, fifth note — the requirement set was already the book's definition
+
+### It is already written down, and the derivation converged on it
+
+The operator's addition — *a Euclidean half-space is required in addition to the orthogonal gravity vector* — is not a new requirement. It is the corpus's own definition of the state, verbatim, in the content files:
+
+> **`content/floor-state.md:7`** — "a bounded continuum bio-tensgrity structure **resting on a Euclidean half space in an orthogonal 1g vector field**."
+>
+> **`content/upright-state.md:7`** — the same, with the structure **standing** rather than resting.
+
+The two states differ in one verb. The environment is specified once, and identically.
+
+That a fortnight of conversation arrived at line 7 from the other direction is worth recording for its own sake: a correct derivation tends to converge on the definition, and the tell that the derivation was correct is that the definition was already there and nobody had read it.
+
+### The two formulations are complements, not duplicates
+
+| Requirement | `content/floor-state.md` | the conversational set |
+|---|---|---|
+| Euclidean half-space — flat, and rigid under load | ● | ● |
+| Orthogonal to $\mathbf{g}$ | ● | ● |
+| **Magnitude — 1g** | ● | implied, unstated |
+| **Warmth** | — | ● |
+
+Each is more precise than the other in one place. The corpus states the **magnitude**: a 1g field is a requirement, and a general gravity field is not one. The conversation states **warmth**, which the geometric definition omits entirely.
+
+### Why warmth should not be added to the definition
+
+`content/floor-state.md` defines a **state**: a bounded structure on a half-space in a 1g field. That is a geometric statement, and it is complete as geometry.
+
+Warmth is a property of a **session** — of a body doing something for a duration — and inserting it into the definition would place a protocol variable inside a state description. That is how definitions become checklists.
+
+So the division is:
+
+| | Domain | Requirements |
+|---|---|---|
+| **The state** | geometry | half-space, orthogonal, 1g |
+| **The session** | protocol | the three above, plus warmth |
+| **The prepared surface** | interface — the term you act on and say aloud | all four |
+
+Three terms, three referents, no drift. The definition stays clean and the session stays complete.
+
+### The derivation order, and what it pays
+
+*The questions elicit the requirements; the practice follows.* This is the inverse of **the default shape** (`AGENTS.md`) — the domain hands you a practice and back-fills the justification afterwards. Here the requirements come first and the practice arrives as a consequence: specifically, as **the equivalence class of objects satisfying them**.
+
+- A floor is a member. A thin mat on a floor is a member. A rug is a member.
+- A mattress is not, because it fails rigidity and normality together.
+- A table is not, because it fails extent and warmth-adjacency.
+- A carpet is not, because it fails rigidity.
+
+Two consequences worth stating plainly:
+
+1. **There is nothing to buy.** The requirements are satisfied by objects people already own and never purchase. This is also why no trial of it will ever be funded — the same arithmetic as the industry blind spot in `assets/2026-11-25-nyt-back-pain.md:65`, arrived at from the opposite end.
+2. **The requirement set is a troubleshooting instrument, and a doctrine is not.** "I tried lying on the floor and it didn't work" becomes a diagnostic — which condition failed, and is it fixable in a minute. That dividend is only available to someone who derived the practice rather than inherited it.
+
+### The delivery: requirements stated, method withheld
+
+The operator's own account of the interface: *state the qualities required, and do not state how you get them until asked.*
+
+**The mechanism is sequencing, not secrecy — and it is value before price.** The requirements establish the stakes: flat, rigid, horizontal, warm, larger than the body. Stated alone they sound like an engineering specification, which is what they are. The method — lie on a rug — is so cheap that stated first it reads as worthless. The requirements are the value of conformance; the method is the price. Say the price first and the value is never heard.
+
+**The question is then the test of interest**, and an asker who asked is an asker who has invested. That is a real mechanism: a self-generated question produces ownership, a pushed answer produces resistance.
+
+**But the filter selects for the confident, and that inverts the target.** The contemporary who most needs this may not ask — not from disinterest, but because asking is a social admission of need, and the whole point of the earlier note is that this population is guarding against being seen on the floor and unable to rise. So the technique must be pointed: **withhold from the sceptic, disclose to the vulnerable.** A filter is only as good as the feed it is aimed at.
+
+**And the second cost is that withholding is not evidence of substance.** It manufactures the impression of a body of knowledge behind the answer, and it works identically for someone who has one and someone who does not. Here it is underwritten — there is a corpus — so the technique is honest. But it is borrowing credibility from a property that charlatans also possess, and it is worth knowing that it is a loan rather than a payment.
+
+#### The Ritchie line, and the repair it needs
+
+The operator's heuristic, quoted from Guy Ritchie's *The Gentlemen*, and offered with the right degree of suspicion:
+
+> Don't show your work to a fool until it is complete.
+
+**It is right about verdicts and wrong about engagement, and the word doing the damage is "fool."**
+
+A verdict is a one-shot act. First impressions of unfinished work are sticky — they set the prior permanently, and no second one is available. Withholding a half-built thing from someone who is only going to *assess* it is therefore correct, and not cynical in the least.
+
+But engagement is the opposite case. Someone who will try to break the thing should see it at any stage, because breaking is cheap whenever it happens and it improves the thing every time it does. The line collapses these two roles into one, and in doing so forbids the single most useful move available to a half-built idea.
+
+So the property is not intellect, it is **role**. Not *don't show a fool*, but **don't show an audience**. Clever people are frequently in the assessing role and will hand you a verdict you cannot unhear; fools will frequently engage and find the hole. The word mis-identifies the variable, which is why the rule reads harsher than the situation requires.
+
+**The counterexample is this record.** None of it would exist under the unrevised rule. The 26-year calf, the clunk, the bars, the mirror, the transient, the futon reversal — every one was shown half-formed, dated and provisional, to something that would not pass a verdict on it. That is where the four falsifiers came from, and where the futon reconciliation came from. Under *wait until it is complete*, the week yields nothing until it is over, and by then the transients have gone back into memory, where they cannot be checked.
+
+**And the test that keeps the practice honest is that the withholding terminates.** Withholding to protect work from premature judgement ends when the work is finished. Withholding that never ends was not protecting the work — it was protecting the position. Same behaviour, different object, and the difference is visible from outside, which is what stops a rhetorical technique from quietly becoming a personality.
+
+**The revised rule:**
+
+> Show incomplete work to anyone who will engage it. Show finished work to anyone who will assess it. Know which one is in front of you.
